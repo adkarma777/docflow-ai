@@ -1,73 +1,71 @@
-# Welcome to your Lovable project
+# 🚀 Soar Scribe Studio
 
-## Project info
+A premium, modern SaaS landing page designed for intelligent document processing, transcription, and workflow automation. Built with cutting-edge technologies for speed, performance, and aesthetic excellence.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## ✨ Features
 
-## How can I edit this code?
+- **Dynamic Hero Section**: Engaging visuals with high-impact call-to-actions.
+- **Modern UI Components**: Built with shadcn/ui for professional, accessible, and themeable interfaces.
+- **Responsive Design**: Seamless experience across mobile, tablet, and desktop devices.
+- **Performance Optimized**: Built on Vite for lightning-fast development and build times.
+- **Glassmorphism Aesthetics**: Modern design language with subtle glows and gradients.
+- **SEO Ready**: Optimized meta tags and semantic HTML structure.
 
-There are several ways of editing your application.
+## 🛠️ Tech Stack
 
-**Use Lovable**
+- **React 18**: Core UI library.
+- **TypeScript**: Static typing for robust developer experience.
+- **Vite**: Next-generation frontend tooling.
+- **Tailwind CSS**: Utility-first CSS styling.
+- **shadcn/ui**: High-quality UI components.
+- **Framer Motion**: Smooth, high-performance animations.
+- **Lucide React**: Beautiful, consistent iconography.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🚀 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js (v18 or higher)
+- npm or bun
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   cd soar-scribe-studio
+   ```
 
-Follow these steps:
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   bun install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+The application will be available at `http://localhost:8080`.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📂 Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+- `src/components`: Reusable UI components and landing page sections.
+- `src/pages`: Main application views.
+- `src/hooks`: Custom React hooks for shared logic.
+- `src/lib`: Utility functions and library configurations.
+- `public/`: Static assets.
+
+## 🚢 Deployment
+
+Generate a production-ready build:
+```bash
+npm run build
 ```
+The optimized files will be located in the `dist/` directory.
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Built with ❤️ by the Soar Scribe Team.
