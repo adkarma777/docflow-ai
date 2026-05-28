@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Check } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const plans = [
   {
@@ -30,6 +31,14 @@ const plans = [
 ];
 
 const Pricing = () => {
+  const navigate = useNavigate();
+
+  const ctaHandlers: Record<string, () => void> = {
+    "Get Started": () => navigate("/signup"),
+    "Start Free Trial": () => navigate("/signup"),
+    "Contact Sales": () => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" }),
+  };
+
   return (
     <section id="pricing" className="py-32 relative">
       <div className="container relative z-10">
@@ -86,7 +95,7 @@ const Pricing = () => {
                 ))}
               </ul>
 
-              <Button variant={plan.featured ? "hero" : "hero-outline"} className="w-full">
+              <Button variant={plan.featured ? "hero" : "hero-outline"} className="w-full" onClick={ctaHandlers[plan.cta]}>
                 {plan.cta}
               </Button>
             </motion.div>

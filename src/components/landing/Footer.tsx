@@ -4,16 +4,16 @@ const Footer = () => {
       <div className="container">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <span className="font-display text-lg font-bold text-gradient">Nova</span>
-            <p className="text-sm text-muted-foreground mt-1">Build faster. Ship smarter.</p>
+            <span className="font-display text-lg font-bold text-gradient">Soar Scribe</span>
+            <p className="text-sm text-muted-foreground mt-1">Write faster. Publish smarter.</p>
           </div>
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
-            <a href="#" className="hover:text-foreground transition-colors">Privacy</a>
-            <a href="#" className="hover:text-foreground transition-colors">Terms</a>
-            <a href="#" className="hover:text-foreground transition-colors">Docs</a>
-            <a href="#" className="hover:text-foreground transition-colors">Status</a>
+            <a href="/privacy" className="hover:text-foreground transition-colors">Privacy</a>
+            <a href="/terms" className="hover:text-foreground transition-colors">Terms</a>
+            <a href="#features" className="hover:text-foreground transition-colors">Features</a>
+            <a href="#pricing" className="hover:text-foreground transition-colors">Pricing</a>
           </div>
-          <p className="text-xs text-muted-foreground">© 2026 Nova. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">© 2026 Soar Scribe. All rights reserved.</p>
         </div>
       </div>
     </footer>
